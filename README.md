@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Rithen 👋
 
-<!--
-**pbr20/pbr20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student  
+💻 Aspiring Software Engineer | Exploring Machine Learning & AI
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on **IoT-based projects, smart monitoring systems, and software development.**
+- 🌱 I’m currently learning **Machine Learning, Python, Data Structures & Algorithms, and System Design.**
+- 👯 I’m looking to collaborate on **Open-source projects, Machine Learning, and innovative IoT solutions.**
+- 🤔 I’m looking for help with **building real-world projects and deepening my understanding of AI and software architecture.**
+- 💬 Ask me about **C++, Python, OOP, ESP32, IoT, and beginner-level Machine Learning.**
+- 📫 How to reach me: **Connect with me through GitHub!**
+- ⚡ Fun fact: **I love turning ideas into projects and learning how things work behind the scenes.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Technologies
+
+C++ • Python • Java • C • HTML • CSS • JavaScript • ESP32
+
+### 🎯 Current Goals
+
+- Build a strong foundation in Machine Learning.
+- Improve problem-solving and algorithmic thinking.
+- Design and develop practical IoT solutions.
+- Become a better software engineer through consistent building and learning.
+
+---
+
+*"Learning never stops. Every project is another opportunity to grow."*
