@@ -8,7 +8,7 @@
 - 👯 I’m looking to collaborate on **Open-source projects, Machine Learning, and innovative IoT solutions.**
 - 🤔 I’m looking for help with **building real-world projects and deepening my understanding of AI and software architecture.**
 - 💬 Ask me about **C++, Python, OOP, ESP32, IoT, and beginner-level Machine Learning.**
-- 📫 How to reach me: **Connect with me through GitHub!**
+- 📫 How to reach me: **Connect with me through GitHub! or Add me on Instagram**
 - ⚡ Fun fact: **I love turning ideas into projects and learning how things work behind the scenes.**
 
 ### 🛠️ Languages & Technologies
